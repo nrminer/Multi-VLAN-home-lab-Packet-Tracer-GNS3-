@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <!-- Router icon (cylinder with arrows) -->
+    <symbol id="router" viewBox="0 0 80 80">
+      <ellipse cx="40" cy="20" rx="32" ry="9" fill="#DAE8FC" stroke="#1F3864" stroke-width="2"/>
+      <path d="M8,20 L8,60 A32,9 0 0 0 72,60 L72,20" fill="#DAE8FC" stroke="#1F3864" stroke-width="2"/>
+      <ellipse cx="40" cy="60" rx="32" ry="9" fill="none" stroke="#1F3864" stroke-width="2"/>
+      <!-- arrows -->
+      <path d="M18,40 L32,40 M28,36 L32,40 L28,44" stroke="#1F3864" stroke-width="2" fill="none"/>
+      <path d="M62,40 L48,40 M52,36 L48,40 L52,44" stroke="#1F3864" stroke-width="2" fill="none"/>
+      <path d="M40,28 L40,42 M36,38 L40,42 L44,38" stroke="#1F3864" stroke-width="2" fill="none"/>
+      <path d="M40,52 L40,38 M36,42 L40,38 L44,42" stroke="#1F3864" stroke-width="2" fill="none"/>
+    </symbol>
+
+    <!-- Switch icon (flat box with arrows) -->
+    <symbol id="switch" viewBox="0 0 80 50">
+      <rect x="4" y="8" width="72" height="34" rx="4" fill="#D5E8D4" stroke="#006400" stroke-width="2"/>
+      <path d="M14,20 L30,20 M26,16 L30,20 L26,24" stroke="#006400" stroke-width="2" fill="none"/>
+      <path d="M66,20 L50,20 M54,16 L50,20 L54,24" stroke="#006400" stroke-width="2" fill="none"/>
+      <path d="M14,30 L30,30 M18,26 L14,30 L18,34" stroke="#006400" stroke-width="2" fill="none"/>
+      <path d="M66,30 L50,30 M62,26 L66,30 L62,34" stroke="#006400" stroke-width="2" fill="none"/>
+    </symbol>
+
+    <!-- PC icon -->
+    <symbol id="pc" viewBox="0 0 70 60">
+      <rect x="6" y="4" width="58" height="36" rx="2" fill="#ffffff" stroke="#444" stroke-width="1.8"/>
+      <rect x="10" y="8" width="50" height="28" fill="#E7F0FE" stroke="#444" stroke-width="1"/>
+      <rect x="20" y="42" width="30" height="8" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+      <rect x="14" y="50" width="42" height="4" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+    </symbol>
+
+    <!-- Server icon -->
+    <symbol id="server" viewBox="0 0 70 60">
+      <rect x="12" y="4" width="46" height="52" rx="2" fill="#ffffff" stroke="#444" stroke-width="1.8"/>
+      <rect x="16" y="9" width="38" height="10" fill="#F0F0F0" stroke="#444" stroke-width="1"/>
+      <rect x="16" y="23" width="38" height="10" fill="#F0F0F0" stroke="#444" stroke-width="1"/>
+      <rect x="16" y="37" width="38" height="10" fill="#F0F0F0" stroke="#444" stroke-width="1"/>
+      <circle cx="50" cy="14" r="1.6" fill="#2ea043"/>
+      <circle cx="50" cy="28" r="1.6" fill="#2ea043"/>
+      <circle cx="50" cy="42" r="1.6" fill="#2ea043"/>
+    </symbol>
+
+    <!-- Laptop icon -->
+    <symbol id="laptop" viewBox="0 0 70 60">
+      <path d="M10,8 L60,8 L58,36 L12,36 Z" fill="#ffffff" stroke="#444" stroke-width="1.8"/>
+      <rect x="14" y="12" width="42" height="20" fill="#E7F0FE" stroke="#444" stroke-width="0.8"/>
+      <path d="M4,38 L66,38 L64,48 L6,48 Z" fill="#F0F0F0" stroke="#444" stroke-width="1.8"/>
+    </symbol>
+
+    <!-- Cloud -->
+    <symbol id="cloud" viewBox="0 0 220 160">
+      <path d="M50,110 Q10,110 25,75 Q10,40 55,45 Q65,15 110,25 Q150,10 170,45 Q215,45 205,85 Q225,120 175,125 Q155,150 110,140 Q70,150 50,110 Z"
+            fill="#F5F5F5" stroke="#666" stroke-width="2"/>
+    </symbol>
+  </defs>
+
+  <!-- Title -->
+  <text x="800" y="42" text-anchor="middle" font-size="24" font-weight="700" fill="#1F3864">Multi-VLAN Home Lab — HQ &amp; Branch with IPsec VPN</text>
+  <text x="800" y="66" text-anchor="middle" font-size="13" font-style="italic" fill="#555">VLAN segmentation · Router-on-a-Stick · OSPF area 0 · ACL · IPsec site-to-site</text>
+
+  <!-- HQ site box -->
+  <rect x="60" y="120" width="480" height="720" rx="6" fill="#FFF2CC" stroke="#D6B656" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="80" y="148" font-size="15" font-weight="700" fill="#7F6000">HQ SITE</text>
+
+  <!-- Branch site box -->
+  <rect x="1060" y="120" width="480" height="720" rx="6" fill="#E1D5E7" stroke="#9673A6" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="1080" y="148" font-size="15" font-weight="700" fill="#4B1F66">BRANCH SITE</text>
+
+  <!-- Cloud -->
+  <use href="#cloud" x="690" y="190" width="220" height="160"/>
+  <text x="800" y="252" text-anchor="middle" font-size="12" font-style="italic" fill="#555">Internet</text>
+  <text x="800" y="270" text-anchor="middle" font-size="11" font-style="italic" fill="#555">OSPF area 0</text>
+
+  <!-- ISP router -->
+  <use href="#router" x="760" y="230" width="80" height="80"/>
+  <text x="800" y="325" text-anchor="middle" font-size="12" font-weight="700" fill="#1F3864">ISP</text>
+  <text x="800" y="340" text-anchor="middle" font-size="10" fill="#555">Cisco 2911 · 2.2.2.2</text>
+
+  <!-- HQ-R1 -->
+  <use href="#router" x="230" y="220" width="80" height="80"/>
+  <text x="270" y="315" text-anchor="middle" font-size="12" font-weight="700" fill="#1F3864">HQ-R1</text>
+  <text x="270" y="330" text-anchor="middle" font-size="10" fill="#555">Cisco 2911 · 1.1.1.1</text>
+  <text x="270" y="343" text-anchor="middle" font-size="9" fill="#1F6FEB" font-weight="600">VPN peer</text>
+
+  <!-- HQ-SW1 -->
+  <use href="#switch" x="230" y="400" width="80" height="50"/>
+  <text x="270" y="468" text-anchor="middle" font-size="12" font-weight="700" fill="#006400">HQ-SW1</text>
+  <text x="270" y="482" text-anchor="middle" font-size="10" fill="#555">Cisco 2960 · trunk 10,20,99</text>
+
+  <!-- HQ endpoints -->
+  <use href="#pc" x="95" y="580" width="70" height="60"/>
+  <text x="130" y="655" text-anchor="middle" font-size="11" font-weight="600">PC-HQ1</text>
+  <text x="130" y="668" text-anchor="middle" font-size="9" fill="#555">VLAN 10</text>
+  <text x="130" y="680" text-anchor="middle" font-size="9" fill="#555">10.10.10.10</text>
+
+  <use href="#server" x="235" y="580" width="70" height="60"/>
+  <text x="270" y="655" text-anchor="middle" font-size="11" font-weight="600">SRV-HQ</text>
+  <text x="270" y="668" text-anchor="middle" font-size="9" fill="#555">VLAN 20</text>
+  <text x="270" y="680" text-anchor="middle" font-size="9" fill="#555">10.10.20.10</text>
+
+  <use href="#laptop" x="385" y="582" width="70" height="60"/>
+  <text x="420" y="655" text-anchor="middle" font-size="11" font-weight="600">ADM-HQ</text>
+  <text x="420" y="668" text-anchor="middle" font-size="9" fill="#555">VLAN 99</text>
+  <text x="420" y="680" text-anchor="middle" font-size="9" fill="#555">10.10.99.10</text>
+
+  <!-- HQ VLAN note -->
+  <rect x="90" y="700" width="360" height="100" rx="4" fill="#FFF8E1" stroke="#7F6000"/>
+  <text x="100" y="720" font-size="11" font-weight="700" font-family="Courier New" fill="#7F6000">VLANs @ HQ</text>
+  <text x="100" y="740" font-size="11" font-family="Courier New" fill="#333">  10  USERS-HQ     10.10.10.0/24</text>
+  <text x="100" y="758" font-size="11" font-family="Courier New" fill="#333">  20  SERVERS-HQ   10.10.20.0/24</text>
+  <text x="100" y="776" font-size="11" font-family="Courier New" fill="#333">  99  MGMT         10.10.99.0/24</text>
+
+  <!-- BR-R2 -->
+  <use href="#router" x="1230" y="220" width="80" height="80"/>
+  <text x="1270" y="315" text-anchor="middle" font-size="12" font-weight="700" fill="#1F3864">BR-R2</text>
+  <text x="1270" y="330" text-anchor="middle" font-size="10" fill="#555">Cisco 2911 · 3.3.3.3</text>
+  <text x="1270" y="343" text-anchor="middle" font-size="9" fill="#1F6FEB" font-weight="600">VPN peer</text>
+
+  <!-- BR-SW1 -->
+  <use href="#switch" x="1230" y="400" width="80" height="50"/>
+  <text x="1270" y="468" text-anchor="middle" font-size="12" font-weight="700" fill="#006400">BR-SW1</text>
+  <text x="1270" y="482" text-anchor="middle" font-size="10" fill="#555">Cisco 2960 · trunk 30,40,99</text>
+
+  <!-- BR endpoints -->
+  <use href="#pc" x="1095" y="580" width="70" height="60"/>
+  <text x="1130" y="655" text-anchor="middle" font-size="11" font-weight="600">PC-BR1</text>
+  <text x="1130" y="668" text-anchor="middle" font-size="9" fill="#555">VLAN 30</text>
+  <text x="1130" y="680" text-anchor="middle" font-size="9" fill="#555">10.20.30.10</text>
+
+  <use href="#server" x="1235" y="580" width="70" height="60"/>
+  <text x="1270" y="655" text-anchor="middle" font-size="11" font-weight="600">SRV-BR</text>
+  <text x="1270" y="668" text-anchor="middle" font-size="9" fill="#555">VLAN 40</text>
+  <text x="1270" y="680" text-anchor="middle" font-size="9" fill="#555">10.20.40.10</text>
+
+  <use href="#laptop" x="1385" y="582" width="70" height="60"/>
+  <text x="1420" y="655" text-anchor="middle" font-size="11" font-weight="600">ADM-BR</text>
+  <text x="1420" y="668" text-anchor="middle" font-size="9" fill="#555">VLAN 99</text>
+  <text x="1420" y="680" text-anchor="middle" font-size="9" fill="#555">10.20.99.10</text>
+
+  <!-- BR VLAN note -->
+  <rect x="1090" y="700" width="360" height="100" rx="4" fill="#F3E5F5" stroke="#4B1F66"/>
+  <text x="1100" y="720" font-size="11" font-weight="700" font-family="Courier New" fill="#4B1F66">VLANs @ Branch</text>
+  <text x="1100" y="740" font-size="11" font-family="Courier New" fill="#333">  30  USERS-BR     10.20.30.0/24</text>
+  <text x="1100" y="758" font-size="11" font-family="Courier New" fill="#333">  40  SERVERS-BR   10.20.40.0/24</text>
+  <text x="1100" y="776" font-size="11" font-family="Courier New" fill="#333">  99  MGMT         10.20.99.0/24</text>
+
+  <!-- ================ LINKS ================ -->
+
+  <!-- HQ-R1 <-> HQ-SW1 trunk -->
+  <line x1="270" y1="300" x2="270" y2="400" stroke="#006400" stroke-width="2.5"/>
+  <rect x="285" y="335" width="120" height="32" fill="#ffffff" stroke="#006400" opacity="0.95"/>
+  <text x="345" y="350" text-anchor="middle" font-size="10" fill="#006400" font-weight="600">802.1Q trunk</text>
+  <text x="345" y="362" text-anchor="middle" font-size="10" fill="#006400">Gi0/0 ↔ Gi0/1</text>
+
+  <!-- HQ-SW1 -> endpoints -->
+  <line x1="250" y1="450" x2="130" y2="580" stroke="#666" stroke-width="1.5"/>
+  <text x="170" y="530" font-size="9" fill="#333">Fa0/1 · access 10</text>
+
+  <line x1="270" y1="450" x2="270" y2="580" stroke="#666" stroke-width="1.5"/>
+  <text x="280" y="520" font-size="9" fill="#333">Fa0/2 · access 20</text>
+
+  <line x1="290" y1="450" x2="420" y2="582" stroke="#666" stroke-width="1.5"/>
+  <text x="365" y="530" font-size="9" fill="#333">Fa0/3 · access 99</text>
+
+  <!-- BR-R2 <-> BR-SW1 trunk -->
+  <line x1="1270" y1="300" x2="1270" y2="400" stroke="#006400" stroke-width="2.5"/>
+  <rect x="1285" y="335" width="120" height="32" fill="#ffffff" stroke="#006400" opacity="0.95"/>
+  <text x="1345" y="350" text-anchor="middle" font-size="10" fill="#006400" font-weight="600">802.1Q trunk</text>
+  <text x="1345" y="362" text-anchor="middle" font-size="10" fill="#006400">Gi0/0 ↔ Gi0/1</text>
+
+  <!-- BR-SW1 -> endpoints -->
+  <line x1="1250" y1="450" x2="1130" y2="580" stroke="#666" stroke-width="1.5"/>
+  <text x="1155" y="530" font-size="9" fill="#333">Fa0/1 · access 30</text>
+
+  <line x1="1270" y1="450" x2="1270" y2="580" stroke="#666" stroke-width="1.5"/>
+  <text x="1280" y="520" font-size="9" fill="#333">Fa0/2 · access 40</text>
+
+  <line x1="1290" y1="450" x2="1420" y2="582" stroke="#666" stroke-width="1.5"/>
+  <text x="1360" y="530" font-size="9" fill="#333">Fa0/3 · access 99</text>
+
+  <!-- HQ-R1 -> ISP -->
+  <line x1="310" y1="260" x2="760" y2="270" stroke="#9C0000" stroke-width="2.5"/>
+  <rect x="440" y="245" width="200" height="32" fill="#ffffff" stroke="#9C0000" opacity="0.95"/>
+  <text x="540" y="260" text-anchor="middle" font-size="11" fill="#9C0000" font-weight="700">203.0.113.0/30</text>
+  <text x="540" y="272" text-anchor="middle" font-size="10" fill="#9C0000">.1 Gi0/1 ↔ Gi0/0 .2</text>
+
+  <!-- ISP -> BR-R2 -->
+  <line x1="840" y1="270" x2="1230" y2="260" stroke="#9C0000" stroke-width="2.5"/>
+  <rect x="910" y="245" width="200" height="32" fill="#ffffff" stroke="#9C0000" opacity="0.95"/>
+  <text x="1010" y="260" text-anchor="middle" font-size="11" fill="#9C0000" font-weight="700">198.51.100.0/30</text>
+  <text x="1010" y="272" text-anchor="middle" font-size="10" fill="#9C0000">.2 Gi0/1 ↔ Gi0/1 .1</text>
+
+  <!-- IPsec tunnel overlay (dashed curve) -->
+  <path d="M 310 230 Q 770 100 1230 230"
+        fill="none" stroke="#1F6FEB" stroke-width="3" stroke-dasharray="12 6"/>
+  <rect x="610" y="95" width="380" height="46" rx="4" fill="#E7F0FE" stroke="#1F6FEB"/>
+  <text x="800" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#1F6FEB">IPsec site-to-site VPN</text>
+  <text x="800" y="126" text-anchor="middle" font-size="10" fill="#1F6FEB">IKEv1 · AES-256 · SHA · DH14 · PSK</text>
+  <text x="800" y="138" text-anchor="middle" font-size="10" fill="#1F6FEB" font-family="Courier New">10.10.0.0/16 ↔ 10.20.0.0/16</text>
+
+  <!-- Legend -->
+  <rect x="60" y="870" width="1480" height="110" rx="4" fill="#FAFAFA" stroke="#999"/>
+  <text x="75" y="895" font-size="13" font-weight="700" fill="#333">Legend &amp; Key Parameters</text>
+
+  <line x1="80" y1="915" x2="140" y2="915" stroke="#9C0000" stroke-width="2.5"/>
+  <text x="150" y="919" font-size="11">WAN link (OSPF area 0)</text>
+
+  <line x1="80" y1="940" x2="140" y2="940" stroke="#006400" stroke-width="2.5"/>
+  <text x="150" y="944" font-size="11">802.1Q trunk (VLANs)</text>
+
+  <line x1="80" y1="965" x2="140" y2="965" stroke="#1F6FEB" stroke-width="3" stroke-dasharray="12 6"/>
+  <text x="150" y="969" font-size="11">IPsec tunnel (logical overlay)</text>
+
+  <text x="420" y="905" font-size="11" font-weight="700" fill="#333" font-family="Courier New">ACLs:</text>
+  <text x="420" y="922" font-size="10" font-family="Courier New">  · VTY ACL 10 — SSH only from MGMT (VLAN 99)</text>
+  <text x="420" y="938" font-size="10" font-family="Courier New">  · NOPE-USERS-TO-HQ-ADMIN — block SSH/Telnet USERS→SERVERS</text>
+  <text x="420" y="954" font-size="10" font-family="Courier New">  · VPN-TRAFFIC (crypto ACL) — 10.10.0.0/16 ↔ 10.20.0.0/16</text>
+
+  <text x="980" y="905" font-size="11" font-weight="700" fill="#333" font-family="Courier New">IPsec parameters:</text>
+  <text x="980" y="922" font-size="10" font-family="Courier New">  Phase 1: AES-256 / SHA / DH14 / PSK / 86400 s</text>
+  <text x="980" y="938" font-size="10" font-family="Courier New">  Phase 2: esp-aes 256 / esp-sha-hmac / PFS gr14 / 3600 s</text>
+  <text x="980" y="954" font-size="10" font-family="Courier New">  PSK: EmergentLab#2026</text>
+
+</svg>
